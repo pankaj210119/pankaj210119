@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Pankaj! 👋
 
-<!--
-**pankaj210119/pankaj210119** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electronics and Communication Engineering (ECE) student interested in Embedded Systems, Firmware Development, and Robotics.
 
-Here are some ideas to get you started:
+### 🚀 What I'm currently working on
+- Developing embedded systems and firmware for drones.
+- Exploring microcontrollers and hardware-software integration.
+- Learning how to build reliable and efficient embedded applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- **Languages:** C, C++, Python
+- **Embedded Systems:** Microcontrollers, Embedded C, Firmware Development
+- **Communication Protocols:** UART, SPI, I2C
+- **Other Tools:** Git, GitHub and hardware debugging tools.
+
+### 📫 How to reach me
+- **Email:** pankaj60450@gmail.com
+
+---
+
+*Learning, building, experimenting, and improving one project at a time.* ⚡
